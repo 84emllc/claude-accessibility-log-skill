@@ -1,0 +1,19 @@
+{{/*
+  Renders data/accessibility_log.json into the #changelog section that the
+  statement prose links to. Newest-first ordering comes from the data file,
+  not the template. `hugo.Data.<name>` reads data/<name>.json.
+*/}}
+{{ with hugo.Data.accessibility_log }}
+<section class="accessibility-log" aria-labelledby="changelog">
+  <h2 id="changelog">Changelog</h2>
+  {{ with .intro }}<p>{{ . }}</p>{{ end }}
+  {{ range .months }}
+  <h3>{{ .label }}</h3>
+  <ul>
+    {{ range .items }}
+    <li><strong>{{ .tag }}</strong> {{ .text }}</li>
+    {{ end }}
+  </ul>
+  {{ end }}
+</section>
+{{ end }}

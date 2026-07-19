@@ -1,0 +1,52 @@
+{
+	"intro": "Accessibility changes to 84em.com, newest first.",
+	"months": [
+		{
+			"label": "July 2026",
+			"items": [
+				{
+					"tag": "Fixed",
+					"text": "Color contrast raised to AA on dimmed terminal-style text across the site."
+				},
+				{
+					"tag": "Fixed",
+					"text": "Site search now gives its input field an accessible name and announces results to screen readers."
+				},
+				{
+					"tag": "Fixed",
+					"text": "Keyboard focus returns to the menu button when the search box closes."
+				},
+				{
+					"tag": "Fixed",
+					"text": "Labs page subtitles no longer break the heading order."
+				},
+				{
+					"tag": "Changed",
+					"text": "Footer link renamed to Accessibility Statement for clarity."
+				}
+			]
+		},
+		{
+			"label": "June 2026",
+			"items": [
+				{ "tag": "Added", "text": "Accessibility statement page." },
+				{
+					"tag": "Added",
+					"text": "Accessible names on the header navigation dropdowns so assistive technology announces them correctly."
+				},
+				{
+					"tag": "Added",
+					"text": "Descriptive labels for homepage sections that have no visible heading."
+				},
+				{
+					"tag": "Fixed",
+					"text": "Heading order corrected across the Labs pages."
+				},
+				{
+					"tag": "Changed",
+					"text": "Conformance target updated to WCAG 2.2 Level AA."
+				}
+			]
+		}
+	]
+}
